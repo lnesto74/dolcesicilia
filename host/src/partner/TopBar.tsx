@@ -53,7 +53,7 @@ export function TopBar({ onMenu, compact = false }: TopBarProps) {
             <SicilyIcon className="h-5 w-5 text-ds-gold" />
             <span className="font-display text-[17px] leading-none tracking-wide">Dolce Sicilia</span>
           </span>
-          <span className="mt-1 text-[9px] uppercase tracking-[0.32em] text-ds-gold">Host</span>
+          <span className="mt-1 text-[9px] uppercase tracking-[0.22em] text-ds-gold">Famiglia</span>
         </Link>
 
         <button

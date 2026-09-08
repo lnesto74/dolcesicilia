@@ -25,7 +25,7 @@ export function SetupScreen() {
         >
           <SicilyIcon className="h-12 w-12 text-ds-gold" />
           <p className="mt-4 font-display text-3xl tracking-wide">DOLCE SICILIA</p>
-          <p className="mt-1 text-[11px] uppercase tracking-[0.38em] text-ds-gold">Host</p>
+          <p className="mt-1 text-[11px] uppercase tracking-[0.22em] text-ds-gold">Famiglia</p>
           <p className="mt-2 text-xs tracking-[0.16em] text-ds-on-navy/50">Handmade today. You earn 20%.</p>
         </motion.div>
 

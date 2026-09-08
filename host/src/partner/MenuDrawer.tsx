@@ -45,7 +45,7 @@ export function MenuDrawer({ open, onClose }: MenuDrawerProps) {
             <div className="px-6 py-8">
               <SicilyIcon className="h-8 w-8 text-ds-gold" />
               <p className="mt-4 font-display text-2xl">Dolce Sicilia</p>
-              <p className="mt-1 text-[10px] uppercase tracking-[0.28em] text-ds-gold">Host</p>
+              <p className="mt-1 text-[10px] uppercase tracking-[0.22em] text-ds-gold">Famiglia</p>
               <p className="mt-3 text-sm text-ds-on-navy/70">Partner. Earn. Delight.</p>
             </div>
             <nav className="flex-1 px-3">

@@ -26,7 +26,7 @@ export function OpeningScreen() {
       <div className="relative mx-auto flex min-h-dvh max-w-lg flex-col items-center px-6 pb-16 pt-[calc(env(safe-area-inset-top)+3rem)] text-center">
         <SicilyIcon className="h-10 w-10 text-ds-gold" />
         <p className="mt-4 font-display text-xl tracking-wide">Dolce Sicilia</p>
-        <p className="mt-1 text-[10px] uppercase tracking-[0.34em] text-ds-gold">Host</p>
+        <p className="mt-1 text-[10px] uppercase tracking-[0.22em] text-ds-gold">Famiglia</p>
 
         <motion.h1
           initial={false}
