@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 import { motion } from "framer-motion";
 import { BottomNav } from "./BottomNav";
+import { GrabTeaseBanner } from "./GrabTeaseBanner";
 import { HostToast } from "./HostToast";
 import { MenuDrawer } from "./MenuDrawer";
 import { TopBar } from "./TopBar";
@@ -19,6 +20,7 @@ export function PartnerShell({
   return (
     <div className="ds-host min-h-dvh bg-ds-ivory">
       <TopBar onMenu={() => setMenuOpen(true)} />
+      {nav && <GrabTeaseBanner />}
       <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
       <motion.main
         initial={false}
