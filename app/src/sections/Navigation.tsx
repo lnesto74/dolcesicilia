@@ -1,12 +1,15 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, ChevronDown, Wine, Home, BookOpen, Newspaper, Users, Mail, Grape, ShoppingBag } from 'lucide-react';
+import { Menu, X, ChevronDown, Wine, Home, BookOpen, Newspaper, Users, Mail, Grape, ShoppingBag, Store } from 'lucide-react';
 import { navigationConfig, WHATSAPP_CATALOG_URL } from '../config';
 import { SicilyIcon } from '../components/SicilyIcon';
 
-// Icon lookup map for dynamic icon resolution from config strings
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Home, BookOpen, Newspaper, Users, Mail, Grape, Wine, Menu, X, ChevronDown, ShoppingBag,
+  Home, BookOpen, Newspaper, Users, Mail, Grape, Wine, Menu, X, ChevronDown, ShoppingBag, Store,
 };
+
+function isPageLink(href: string) {
+  return href.startsWith('/') || href.startsWith('http');
+}
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -73,7 +76,7 @@ export function Navigation() {
           </button>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-8" role="menubar">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-8" role="menubar">
             {navLinks.map((link) => (
                 <div
                   key={link.name}
@@ -82,6 +85,15 @@ export function Navigation() {
                   onMouseLeave={() => setActiveDropdown(null)}
                   role="none"
                 >
+                  {isPageLink(link.href) ? (
+                    <a
+                      href={link.href}
+                      className="flex items-center gap-1 text-sm text-ink-700 hover:text-mediterranean-700 transition-colors duration-300 py-2"
+                      role="menuitem"
+                    >
+                      {link.name}
+                    </a>
+                  ) : (
                   <button
                     onClick={() => !link.dropdown && scrollToSection(link.href)}
                     className="flex items-center gap-1 text-sm text-ink-700 hover:text-mediterranean-700 transition-colors duration-300 py-2"
@@ -96,6 +108,7 @@ export function Navigation() {
                       }`} aria-hidden="true" />
                     )}
                   </button>
+                  )}
 
                   {/* Dropdown Menu */}
                   {link.dropdown && (
@@ -210,6 +223,16 @@ export function Navigation() {
                       ))}
                     </div>
                   </div>
+                ) : isPageLink(link.href) ? (
+                  <a
+                    href={link.href}
+                    className="flex items-center gap-3 w-full py-4 text-lg text-ink-800 border-b border-beige-700 hover:text-mediterranean-700 transition-colors"
+                    role="menuitem"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    {IconComponent && <IconComponent className="w-5 h-5 text-mediterranean-700" />}
+                    {link.name}
+                  </a>
                 ) : (
                   <button
                     onClick={() => scrollToSection(link.href)}

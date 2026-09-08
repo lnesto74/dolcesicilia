@@ -102,12 +102,21 @@ export function Footer() {
               <ul className="space-y-3">
                 {group.links.map((link) => (
                   <li key={link.name}>
-                    <button
-                      onClick={() => scrollToSection(link.href)}
-                      className="text-ink-600 text-sm hover:text-mediterranean-700 transition-colors"
-                    >
-                      {link.name}
-                    </button>
+                    {link.href.startsWith('#') ? (
+                      <button
+                        onClick={() => scrollToSection(link.href)}
+                        className="text-ink-600 text-sm hover:text-mediterranean-700 transition-colors"
+                      >
+                        {link.name}
+                      </button>
+                    ) : (
+                      <a
+                        href={link.href}
+                        className="text-ink-600 text-sm hover:text-mediterranean-700 transition-colors"
+                      >
+                        {link.name}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
