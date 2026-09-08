@@ -2,6 +2,8 @@
 
 import type { ReactNode } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { demoHost, PRODUCT_IMAGES } from "@/data/demoHost";
 import { hostAsset } from "@/lib/assets";
 import { WeeklyChart } from "../charts";
@@ -52,6 +54,21 @@ export function OverviewScreen() {
               You provide the location. We handle everything else.
             </p>
           </HostCard>
+
+          <Link href="/experience" className="block">
+            <HostCard className="transition-colors hover:border-ds-gold/35">
+              <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-ds-gold">
+                For your customers
+              </p>
+              <div className="mt-3 flex items-center justify-between gap-3">
+                <p className="font-display text-2xl leading-none text-ds-ink">
+                  See the customer experience
+                </p>
+                <ChevronRight className="h-5 w-5 shrink-0 text-ds-gold" strokeWidth={1.4} />
+              </div>
+              <p className="mt-2 text-sm text-ds-muted">From selection to sweet moment in seconds.</p>
+            </HostCard>
+          </Link>
 
           <HostCard>
             <div className="flex items-start justify-between gap-3">

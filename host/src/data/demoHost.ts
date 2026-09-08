@@ -26,6 +26,16 @@ export const FRIDGE_IMAGE = "/images/smart-fridge.png";
 export const STORY_IMAGE = "/images/reward-sicily.jpg";
 export const SETUP_IMAGE = "/images/products/classic-mono.jpg";
 
+export const EXPERIENCE_IMAGES = {
+  tapScreen: "/images/experience/tap-screen.jpg",
+  fridgeScreen: "/images/experience/fridge-screen.jpg",
+  fridgeNfc: "/images/experience/fridge-nfc.jpg",
+  fridgeInterior: "/images/experience/fridge-interior.jpg",
+  openFridge: "/images/experience/open-fridge.jpg",
+  retrieve: "/images/experience/retrieve.jpg",
+  packagingBox: "/images/experience/dolce-sicilia-tiramisu-box.jpg",
+} as const;
+
 export const demoHost = {
   partner: {
     name: "Cafe idaki",

@@ -1,11 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import {
   ChefHat,
   ChevronRight,
   CircleDollarSign,
   MessageCircle,
   Package,
+  TabletSmartphone,
   Thermometer,
 } from "lucide-react";
 import { demoHost } from "@/data/demoHost";
@@ -50,7 +52,16 @@ export function SupportScreen() {
       <h1 className="font-display text-4xl text-ds-ink">Need anything?</h1>
       <p className="mt-2 text-sm text-ds-muted">We’re here to help.</p>
 
-      <div className="mt-6 overflow-hidden rounded-[18px] border border-[rgba(10,30,45,0.08)] bg-ds-panel">
+      <Link
+        href="/experience"
+        className="mt-6 flex items-center gap-4 rounded-[18px] border border-[rgba(10,30,45,0.08)] bg-ds-panel px-5 py-4"
+      >
+        <TabletSmartphone className="h-5 w-5 text-ds-gold" strokeWidth={1.35} />
+        <span className="flex-1 text-sm text-ds-ink">How the smart fridge works</span>
+        <ChevronRight className="h-4 w-4 text-ds-muted" strokeWidth={1.4} />
+      </Link>
+
+      <div className="mt-3 overflow-hidden rounded-[18px] border border-[rgba(10,30,45,0.08)] bg-ds-panel">
         {rows.map((row, index) => {
           const Icon = row.icon;
           const message = row.message.replace(demoHost.partner.name, live.name);
