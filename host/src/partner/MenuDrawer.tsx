@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { BookOpen, Calculator, LayoutDashboard, Sparkles, Store, TabletSmartphone } from "lucide-react";
+import { BookOpen, Calculator, Heart, LayoutDashboard, Sparkles, Store, TabletSmartphone } from "lucide-react";
 import { SicilyIcon } from "@/components/SicilyIcon";
 import { usePartner } from "./PartnerProvider";
 
@@ -14,6 +14,7 @@ type MenuDrawerProps = {
 const links = [
   { href: "/overview", label: "Overview", icon: LayoutDashboard },
   { href: "/experience", label: "Customer experience", icon: TabletSmartphone },
+  { href: "/loved", label: "Loved on Grab", icon: Heart },
   { href: "/simulator", label: "30-day simulator", icon: Calculator },
   { href: "/story", label: "Why host", icon: BookOpen },
   { href: "/setup", label: "Preview another location", icon: Store },

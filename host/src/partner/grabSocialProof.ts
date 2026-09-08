@@ -1,39 +1,46 @@
 export const GRAB_TEASE_REVIEWS = [
   {
     name: "Vera",
-    text: "The best tiramisù I have ever had. Mascarpone melting in the mouth.",
+    tease: "The best tiramisù I have ever had. Mascarpone melting in the mouth.",
+    text: "Wow, I think this is the best tiramisu I have ever had!! Mascarpone is melting in the mouth. Just so well balanced! Love it.",
     item: "Classic Tiramisù",
   },
   {
     name: "Vero",
-    text: "On par with the most exceptional ones I’ve tasted in Italy.",
+    tease: "On par with the most exceptional ones I’ve tasted in Italy.",
+    text: "A refined, beautifully-composed tiramisu on par with some of the most exceptional ones I've tasted in Italy. Would gladly recommend.",
     item: "Classic Tiramisù",
   },
   {
     name: "Mita",
-    text: "My third time ordering. Truly exceptional — among the best I’ve ever had.",
+    tease: "My third time ordering. Truly exceptional — among the best I’ve ever had.",
+    text: "This is my third time ordering the classic tiramisu, and I must say, it never disappoints. Truly exceptional — among the best I've ever had.",
     item: "Classic Tiramisù",
   },
   {
     name: "Shuen T.",
-    text: "Love this. Third time ordering. Yummy dessert.",
+    tease: "Love this. Third time ordering. Yummy dessert.",
+    text: "Love this! Third time ordering. Yummy dessert!",
     item: "Classic Italian Tiramisù",
   },
   {
     name: "Hazel G.",
-    text: "Will definitely come back. So happy to find this in our neighbourhood.",
+    tease: "Will definitely come back. So happy to find this in our neighbourhood.",
+    text: "First time ordering but will definitely come back for more! Very happy to find such tasty tiramisu in our neighbourhood.",
     item: "Classic & Orange Liquor",
   },
   {
     name: "Rebecca",
-    text: "Ridiculously delicious. That coffee and liqueur linger.",
+    tease: "Ridiculously delicious. That coffee and liqueur linger.",
+    text: "Ridiculously delicious. Love the strong taste of coffee and liqueur.",
     item: "Classic Tiramisù",
   },
 ] as const;
 
 const SOLD_KEY = "ds-famiglia-grab-sold";
-const HIDDEN_KEY = "ds-famiglia-grab-tease-hidden";
-const HIDE_FOR_MS = 18 * 60 * 60 * 1000;
+
+/** In-memory only: close lasts until a full page refresh. */
+let teaseDismissedThisVisit = false;
 
 /** ~1,000 portions by early June 2026, then a gentle climb (~9 a day). */
 const ANCHOR_SOLD = 1000;
@@ -61,12 +68,11 @@ export function nextLiveSold(current: number): number {
 }
 
 export function isTeaseHidden(): boolean {
-  if (typeof window === "undefined") return true;
-  const hiddenAt = Number(window.localStorage.getItem(HIDDEN_KEY) || 0);
-  if (!hiddenAt) return false;
-  return Date.now() - hiddenAt < HIDE_FOR_MS;
+  return teaseDismissedThisVisit;
 }
 
 export function hideTease() {
-  window.localStorage.setItem(HIDDEN_KEY, String(Date.now()));
+  teaseDismissedThisVisit = true;
+  if (typeof window === "undefined") return;
+  window.localStorage.removeItem("ds-famiglia-grab-tease-hidden");
 }

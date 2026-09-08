@@ -11,16 +11,19 @@ import { TopBar } from "./TopBar";
 export function PartnerShell({
   children,
   nav = true,
+  grabTease,
 }: {
   children: ReactNode;
   nav?: boolean;
+  grabTease?: boolean;
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const showGrabTease = grabTease ?? nav;
 
   return (
     <div className="ds-host min-h-dvh bg-ds-ivory">
       <TopBar onMenu={() => setMenuOpen(true)} />
-      {nav && <GrabTeaseBanner />}
+      {showGrabTease && <GrabTeaseBanner />}
       <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
       <motion.main
         initial={false}
