@@ -20,6 +20,18 @@
   --color-charcoal: var(--charcoal);
   --font-serif: var(--font-cormorant);
   --font-sans: var(--font-inter);
+  --font-display: var(--font-playfair), var(--font-cormorant), Georgia, serif;
+  --color-ds-navy: #071b2d;
+  --color-ds-navy-dark: #061725;
+  --color-ds-ivory: #f7f0e5;
+  --color-ds-cream: #efe4d3;
+  --color-ds-panel: #fbf7ef;
+  --color-ds-gold: #c2954b;
+  --color-ds-gold-dark: #a97c36;
+  --color-ds-ink: #10283c;
+  --color-ds-on-navy: #f8f1e7;
+  --color-ds-muted: #6f7375;
+  --color-ds-positive: #4e8a64;
 }
 
 html {
@@ -73,4 +85,38 @@ input[type="range"]::-moz-range-thumb {
   background: var(--gold);
   cursor: pointer;
   border: 2px solid var(--cream);
+}
+
+.ds-host {
+  min-height: 100dvh;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.ds-host input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(8, 30, 48, 0.16);
+}
+
+.ds-host input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #c2954b;
+  cursor: pointer;
+  border: 2px solid #fbf7ef;
+  box-shadow: 0 1px 4px rgba(7, 27, 45, 0.18);
+}
+
+.ds-host input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #c2954b;
+  cursor: pointer;
+  border: 2px solid #fbf7ef;
 }

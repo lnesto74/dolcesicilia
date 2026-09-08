@@ -7,7 +7,9 @@ High-converting marketing page for recruiting buildings to host a free Dolce Sic
 | URL | Purpose |
 |-----|---------|
 | `https://www.tiramisusg.com/host/` | Main landing page |
-| `https://www.tiramisusg.com/vending` | Alias — same page |
+| `https://www.tiramisusg.com/host/setup/` | Partner app — demo setup |
+| `https://www.tiramisusg.com/host/overview/` | Partner app — live dashboard |
+| `https://www.tiramisusg.com/vending` | Alias — same landing page |
 | `https://www.tiramisusg.com/api/lead` | Lead form API (Vercel serverless) |
 
 ## Quick start

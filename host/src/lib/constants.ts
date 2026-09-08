@@ -14,5 +14,16 @@ export function calculateHostEarnings(itemsPerDay: number) {
   return { monthly, yearly };
 }
 
+/** Site origin — used for metadataBase (no /host suffix). */
+export const SITE_ROOT =
+  process.env.NEXT_PUBLIC_SITE_ROOT ?? "https://www.tiramisusg.com";
+
+/** Canonical host landing page URL. */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.tiramisusg.com/host";
+  process.env.NEXT_PUBLIC_SITE_URL ?? `${SITE_ROOT}/host/`;
+
+/** Path-only canonical for Next metadata (resolved against SITE_ROOT). */
+export const HOST_CANONICAL_PATH = "/host/";
+
+/** Path-only OG image (resolved against SITE_ROOT). */
+export const HOST_OG_IMAGE_PATH = "/host/og-host.jpg";

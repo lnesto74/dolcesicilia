@@ -1,6 +1,7 @@
 import { SicilyIcon } from "./SicilyIcon";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "./WhatsAppIcon";
+import { hostAsset } from "@/lib/assets";
 
 export function Footer() {
   const whatsappUrl = getWhatsAppUrl();
@@ -26,6 +27,12 @@ export function Footer() {
               rel="noopener noreferrer"
             >
               tiramisusg.com
+            </a>
+            <a
+              href={hostAsset("/setup/")}
+              className="transition-colors hover:text-navy"
+            >
+              Partner app
             </a>
             <a
               href={whatsappUrl}
