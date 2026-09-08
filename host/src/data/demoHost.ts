@@ -33,6 +33,8 @@ export const EXPERIENCE_IMAGES = {
   fridgeInterior: "/images/experience/fridge-interior.jpg",
   openFridge: "/images/experience/open-fridge.jpg",
   retrieve: "/images/experience/retrieve.jpg",
+  paymentScreen: "/images/experience/payment-screen.jpg",
+  takeProduct: "/images/experience/take-product.jpg",
   packagingBox: "/images/experience/dolce-sicilia-tiramisu-box.jpg",
 } as const;
 
