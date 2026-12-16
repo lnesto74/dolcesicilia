@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pandoro al Tiramisù · Christmas 2026 | Dolce Sicilia Singapore</title>
-<meta name="description" content="Five golden stars of pandoro, four layers of tiramisù cream. 100 gift boxes for Singapore. S$189 plus S$8 delivery on 23, 24 or 25 December 2026.">
+<meta name="description" content="Five golden stars of pandoro, four layers of tiramisù cream. 100 gift boxes for Singapore. S$189 plus S$8 delivery on 20–29 December 2026.">
 <meta name="theme-color" content="#101e32">
 <link rel="canonical" href="https://www.tiramisusg.com/christmas2026">
 <meta property="og:title" content="Pandoro al Tiramisù • Dolce Sicilia">
 <meta property="og:image" content="https://www.tiramisusg.com/christmas2026/gift.jpg">
-<meta property="og:description" content="100 Christmas gifts. Singapore delivery on 23, 24 &amp; 25 December. S$189 + S$8 delivery.">
+<meta property="og:description" content="100 Christmas gifts. Singapore delivery on 20–29 December. S$189 + S$8 delivery.">
 <style>
 *{box-sizing:border-box}
 :root{--navy:#101e32;--paper:#fbf5e9;--gold:#f2c984;--line:#ffffff38}
@@ -49,10 +49,29 @@ small{display:block;font-size:14px;line-height:1.5;margin-top:12px}
 footer{border-top:1px solid var(--line)}
 @media(max-width:760px){section{grid-template-columns:1fr}.photo img{height:49svh;min-height:320px}.brand{font-size:16px}header{padding:16px 5vw}.copy{padding:27px 6vw 38px}h1{font-size:53px}.light img{max-height:480px}.label{font-size:11px}body{font-size:16px}}
 @media print{body{background:white;color:black}header,form,button,.photo,img,footer{display:none}section{display:block}#terms h3,em,.label{color:black}h1,h2{font-size:25px}.copy,#terms{padding:8px}}
+
+#experience{background:#17283e;border-top:1px solid var(--line)}
+#experience video{width:100%;max-height:780px;display:block;background:#081422}
+#experience h2{font-size:clamp(46px,5vw,82px)}
+#experience li{margin-bottom:10px}
+#experience ul{padding-left:1.15em}
+#experience li::marker{color:var(--gold)}
+#promotion-link{border-left:2px solid var(--gold);padding-left:16px;font-size:16px}
+#promotion-link a:first-child{color:var(--gold);font-family:Georgia,serif;font-size:21px}
+#promotion-link small{margin-top:5px}
+dialog#terms{width:min(94%,810px);max-height:88dvh;overflow:auto;color:var(--navy);background:var(--paper);border:0;border-radius:12px;padding:0 6px 24px;overscroll-behavior:contain;font-size:16px}
+#terms article{padding:0 clamp(16px,4vw,48px)}
+#terms h3{color:var(--navy);margin:28px 0 6px}
+#terms h2{font-size:clamp(32px,5vw,51px)}
+#terms::backdrop{background:#030b18c9}
+#terms .bar{position:sticky;top:0;padding:10px 14px;background:var(--paper);border-bottom:1px solid #09183133}
+.bar button{width:auto;padding:9px 18px}
+body:has(dialog[open]){overflow:hidden}
+@media print{body:has(dialog[open]) :is(main,header,footer){display:none}dialog#terms[open]{position:static;display:block;max-height:none;width:100%;overflow:visible}.bar{display:none}}
 </style>
 </head>
 <body>
-<header><a href="/" class="brand">DOLCE SICILIA</a><a href="#request">Christmas 2026 ↓</a></header>
+<header><a href="/" class="brand">DOLCE SICILIA</a><a href="#availability">Christmas 2026 ↓</a></header>
 <main>
 <section>
 <div class="photo"><img src="/christmas2026/gift.jpg" alt="Five tiers of pandoro and mascarpone cream in a clear gift box with a midnight-blue ribbon" fetchpriority="high"></div>
@@ -60,11 +79,15 @@ footer{border-top:1px solid var(--line)}
 <div class="label">Singapore &nbsp; ✦ &nbsp; 100 gift boxes</div>
 <h1>Pandoro<br><em>al Tiramisù</em></h1>
 <p>Five golden stars of Italian pandoro, four layers of tiramisù cream and a dusting of cocoa. Wrapped in midnight blue and gold, ready to give.</p>
-<p><strong>S$189 per pandoro</strong> + S$8 per delivery.<br>23, 24 or 25 December 2026 only.</p>
-<div id="promotion-link"></div>
+<p><strong>S$189 per pandoro</strong> + S$8 per delivery.<br>20–29 December 2026 only.</p>
+<div id="promotion-link">
+<a href="#experience">Watch the journey to Scicli ↓</a>
+<small><a href="#terms">How to reserve · Delivery &amp; payment</a></small>
+</div>
+<div id="availability"></div>
 <form id="request">
 <div class="row">
-<label>Delivery date<select id="day" required><option value="">Choose a date</option><option value="23">23 December</option><option value="24">24 December</option><option value="25">25 December</option></select></label>
+<label>Delivery date<select id="day" required><option value="">Choose a date</option><option value="20">20 December</option><option value="21">21 December</option><option value="22">22 December</option><option value="23">23 December</option><option value="24">24 December</option><option value="25">25 December</option><option value="26">26 December</option><option value="27">27 December</option><option value="28">28 December</option><option value="29">29 December</option></select></label>
 <label>Gift boxes<input id="qty" type="number" min="1" max="100" step="1" required value="1" inputmode="numeric"></label>
 </div>
 <div class="row price"><span>Total for one address</span><output id="total" aria-live="polite">S$197</output></div>
@@ -75,6 +98,18 @@ footer{border-top:1px solid var(--line)}
 <small>Prefer to call? <a href="tel:+6591329303">+65 9132 9303</a> · Images are illustrative.</small>
 </div>
 </section>
+<section id="experience" aria-labelledby="journey">
+<div class="copy">
+<div class="label">A Christmas Journey to Sicily</div>
+<h2 id="journey">Come to <em>Scicli.</em></h2>
+<p>Imagine a slow evening on Via Francesco Mormino Penna. The stone turns honey-gold, the cafés fill with voices, and there’s still time for one more espresso. This is Scicli, the town behind Dolce Sicilia.</p>
+<p style="font:italic 26px Georgia,serif">Chef Luca</p>
+<p>Our short film follows the route from Singapore through Rome or Milan to Catania, then south by road to Scicli. From the glow of a Christmas table to the little square outside San Michele, it’s a journey home.</p>
+<small>18 seconds · A silent photo film · Illustrative scenes</small>
+<p><a href="#availability">Choose your delivery date ↑</a></p>
+</div>
+<video controls playsinline preload="none" poster="/christmas2026/scicli.jpg" width="720" height="900" style="height:auto" aria-label="A silent journey from the Christmas table in Singapore to Scicli via Catania" src="/christmas2026/scicli.mp4"><a href="/christmas2026/scicli.mp4">Watch the journey</a></video>
+</section>
 <section class="light">
 <div class="copy"><div class="label">A Christmas note from Luca</div>
 <h2>Who gets the<br>star on top?</h2>
@@ -83,19 +118,44 @@ footer{border-top:1px solid var(--line)}
 <p style="font:italic 26px Georgia,serif">Buon Natale, Luca</p></div>
 <img src="/christmas2026/stars.jpg" loading="lazy" alt="Unboxed star-shaped pandoro with cocoa-dusted cream on a Christmas table">
 </section>
-<!-- DRAW -->
+
 </main>
-<footer><span>Dolce Sicilia · AILITY PTE. LTD. · UEN 202326003G</span><a href="/">Return to Dolce Sicilia</a></footer>
+<dialog id="terms" aria-labelledby="rules-title">
+<div class="bar row"><span>Dolce Sicilia · 2026</span><button type="button" autofocus id="dismiss">Close ×</button></div>
+<article>
+<h2 id="rules-title">How to reserve</h2>
+<h3>01 &nbsp; Pick a day</h3>
+<p>Choose a delivery date from 20 to 29 December 2026 inclusive and the number of boxes. We’re making 100 in total. Dates and quantities are subject to availability.</p>
+<h3>02 &nbsp; Check your total</h3>
+<p>Each gift box costs S$189. One delivery to one Singapore address is S$8. That’s S$197 for one or S$386 for two delivered together. For different addresses, send a separate request for each.</p>
+<h3>03 &nbsp; Confirm with our team</h3>
+<p>Tap “Check availability on WhatsApp”, add your postal code and send. We’ll confirm availability, delivery timing and payment details. Please ask about dietary requirements before paying. Your request alone does not reserve a box.</p>
+<p>Questions? <a href="tel:+6591329303">Call +65 9132 9303</a>.</p>
+</article></dialog>
+<footer><a href="#terms">How to reserve</a><span>Dolce Sicilia · AILITY PTE. LTD. · UEN 202326003G</span><a href="/">Return to Dolce Sicilia</a></footer>
 <script>
+const rules=document.getElementById('terms');
+function syncRules(){
+ if(location.hash==='#terms'){
+   if(!rules.open){rules.showModal();rules.scrollTop=0;}
+ }else if(rules.open)rules.close();
+}
+document.getElementById('dismiss').onclick=()=>rules.close();
+rules.addEventListener('close',()=>{
+ if(location.hash==='#terms')history.replaceState(null,'',location.pathname+location.search);
+});
+window.addEventListener('hashchange',syncRules);
+syncRules();
+
 const form=document.getElementById('request'),qty=document.getElementById('qty'),day=document.getElementById('day'),total=document.getElementById('total');
 function refresh(){
  const now=Date.now();
  for(const option of day.options){
    if(!option.value)continue;
-   option.disabled=now>=Date.parse('2026-12-'+option.value+'T23:59:59.999+08:00');
+   option.disabled=now>=Date.parse('2026-12-'+(Number(option.value)+1)+'T00:00:00+08:00');
    if(option.disabled && option.selected)day.value='';
  }
- const ended=now>=Date.parse('2026-12-26T00:00:00+08:00');
+ const ended=now>=Date.parse('2026-12-30T00:00:00+08:00');
  form.hidden=ended;document.getElementById('closed').hidden=!ended;
  total.value=qty.validity.valid?'S$'+(189*Number(qty.value)+8):'—';
  return !ended;
