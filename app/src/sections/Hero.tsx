@@ -84,6 +84,12 @@ export function Hero({ isReady }: { isReady: boolean }) {
           {heroConfig.mainTitle}
         </h1>
 
+        {Date.now() < Date.parse('2026-12-26T00:00:00+08:00') && (
+          <a href="/christmas2026" className="inline-block mt-6 rounded-full bg-cream-500 px-5 py-3 font-semibold text-ink-900">
+            Christmas 2026 · Pandoro al Tiramisù →
+          </a>
+        )}
+
         {/* CTA */}
         {heroConfig.ctaButtonText && (
           <div className={`mt-10 transition-all duration-700 ease-out ${phase >= 3 ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
