@@ -6,6 +6,10 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/christmas",
+      "destination": "/christmas2026/index.html"
+    },
+    {
       "source": "/christmas2026",
       "destination": "/christmas2026/index.html"
     },
