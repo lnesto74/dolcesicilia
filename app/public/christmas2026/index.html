@@ -99,7 +99,11 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 #experience img{height:auto}
 @media(min-width:761px){.photo{position:sticky;top:0;align-self:start}.photo img{max-height:100svh}}
 @media print{video{display:none}}
-.draft-note{border-left:3px solid var(--gold);padding:6px 0 6px 14px;font-size:17px;line-height:1.45}.draft-note strong{display:block}main .draft-note strong{color:var(--gold)}</style>
+#draw-details{margin:16px 0;border-block:1px solid var(--line)}
+#draw-details summary{cursor:pointer;color:var(--gold);padding:14px 0;font-weight:600;line-height:1.4}
+#draw-details summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#draw-details[open] summary{padding-bottom:0}
+</style>
 </head>
 <body>
 <header><a href="https://www.tiramisusg.com/" class="brand">DOLCE SICILIA</a><a href="#availability">Book your pandoro here ↓</a></header>
@@ -113,18 +117,18 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 <p><strong>S$189 per pandoro</strong> + S$8 per delivery.<br>Singapore delivery from 20 to 29 December 2026 inclusive, subject to confirmation.<br><b>Bookings close on 29 December 2026 at 20:00 SGT.</b></p>
 <div id="availability" class="facts">
 <div class="lucky"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M4 14h56v11a7 7 0 0 0 0 14v11H4V39a7 7 0 0 0 0-14Z"/><path d="M44 15v34" stroke-dasharray="4 4"/><path fill="currentColor" stroke="none" d="m13 33 10-4 1-11 4-1 3 10 7-2q6 0 2 4l-9 5-1 11-4 1-2-10-7 2Z"/></svg><span>A chance to win a trip to Scicli, the hometown of Dolce Sicilia</span></div>
-<p class="draft-note"><strong>The draw rules are still in draft.</strong> Ask Dolce Sicilia for the terms before you pay.</p><p><b>Lucky draw · 2 January 2027 · 6 pm SGT</b></p>
-<p><b>30+ eligible participants</b> · One winner travels to Sicily. <b>2–29</b> · Caltagirone ceramics. With 2 participants, each receives one without a draw. With 3–29, three people are drawn to receive one each. <b>Fewer than 2</b> · No draw or prize.</p><p>Open to anyone aged 18 or over, wherever they live. Each eligible Pandoro al Tiramisù paid for in full gives you one entry. Each person counts once towards the threshold, even with multiple entries.</p><p>The prize for one includes only these three items. Return economy flights from Singapore to Catania via Milan or Rome. A private car with a driver from Catania Airport to Scicli and back to the airport. Two nights in an Airbnb in a historic palazzo in central Scicli.</p>
-<p><a href="#terms">Read the draft draw rules</a> · <a href="#experience">Explore Scicli ↓</a> · <a href="#film">Watch the film</a></p>
+<p><b>Lucky draw · 2 January 2027 · 6 pm SGT</b></p>
+<p><b>30+ eligible participants</b> · One winner travels to Sicily. <b>2–29</b> · Caltagirone ceramics. With 2 participants, each receives one without a draw. With 3–29, three people are drawn to receive one each. <b>Fewer than 2</b> · No draw or prize.</p><details id="draw-details"><summary>Who can enter and what’s included?</summary><p>Open to anyone aged 18 or over, wherever they live. Each eligible Pandoro al Tiramisù paid for in full gives you one entry. Each person counts once towards the threshold, even with multiple entries.</p><p>The prize for one includes only these three items. Return economy flights from Singapore to Catania via Milan or Rome. A private car with a driver from Catania Airport to Scicli and back to the airport. Two nights in an Airbnb in a historic palazzo in central Scicli.</p>
+</details><p><a href="#terms">Read the draw rules</a> · <a href="#experience">Explore Scicli ↓</a> · <a href="#film">Watch the film</a></p>
 </div><form id="request"><p id="deadline" role="status">Bookings close on 29 December 2026 at 20:00 SGT.</p><div id="stock" role="status"><strong id="stock-count">Limited Christmas edition</strong><small id="stock-note">Ask us on WhatsApp for current availability.</small></div>
 <div class="row">
 <label>Delivery date<select id="day" required><option value="">Select delivery day</option><option value="20">20 December</option><option value="21">21 December</option><option value="22">22 December</option><option value="23">23 December</option><option value="24">24 December</option><option value="25">25 December</option><option value="26">26 December</option><option value="27">27 December</option><option value="28">28 December</option><option value="29">29 December</option></select></label>
 <label>Gift boxes<input id="qty" type="number" min="1" step="1" required value="1" inputmode="numeric"></label>
 </div>
 <div class="row price"><span>Total for one address</span><output id="total" aria-live="polite">S$197</output></div>
-<p>Sending a WhatsApp message does not reserve your box. Your booking is only confirmed when Dolce Sicilia confirms availability.</p>
-<p class="draft-note"><strong>The draw rules are still in draft.</strong> Ask Dolce Sicilia for the terms before you pay. <a href="#terms">Read the draft draw rules</a></p><button type="submit">Book your pandoro here</button>
-<small id="wa-help">Opens WhatsApp with your request. Review it and press Send yourself.</small>
+
+<button type="submit">Book your pandoro here</button>
+
 
 <small>For allergies or dietary requirements, please ask before ordering.</small>
 </form>
@@ -147,11 +151,11 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 <h2 id="home">Come home <em>with me.</em></h2>
 <p>There’s a moment in Scicli, just before dinner, when the last sunlight catches the balconies. Someone pulls a chair out into the square. A friend waves you over. That’s the Sicily I’d love you to know.</p>
 <p style="font:italic 26px Georgia,serif">Con affetto, Luca</p>
-<p class="draft-note"><strong>The draw rules are still in draft.</strong> Ask Dolce Sicilia for the terms before you pay.</p><p><strong>The prize for one includes only these three items.</strong></p><ul><li>Return economy flights from Singapore to Catania via Milan or Rome.</li><li>A private car with a driver from Catania Airport to Scicli and back to the airport.</li><li>Two nights in an Airbnb in a historic palazzo in central Scicli.</li></ul><p>We’ll coordinate available travel slots with the winner for March–June or October–December 2027.</p>
-<p><b>30+ eligible participants</b> · One winner travels to Sicily. <b>2–29</b> · Caltagirone ceramics. With 2 participants, each receives one without a draw. With 3–29, three people are drawn to receive one each. <b>Fewer than 2</b> · No draw or prize.</p><a href="#terms">Read the draft draw rules</a>
+<p><strong>The prize for one includes only these three items.</strong></p><ul><li>Return economy flights from Singapore to Catania via Milan or Rome.</li><li>A private car with a driver from Catania Airport to Scicli and back to the airport.</li><li>Two nights in an Airbnb in a historic palazzo in central Scicli.</li></ul><p>We’ll coordinate available travel slots with the winner for March–June or October–December 2027.</p>
+<p><b>30+ eligible participants</b> · One winner travels to Sicily. <b>2–29</b> · Caltagirone ceramics. With 2 participants, each receives one without a draw. With 3–29, three people are drawn to receive one each. <b>Fewer than 2</b> · No draw or prize.</p><a href="#terms">Read the draw rules</a>
 </div>
 <figure><video controls playsinline preload="none" poster="/christmas2026/scicli-v5.jpg" width="864" height="1080" aria-label="From Singapore to Scicli, Sicily" src="/christmas2026/scicli-v5.mp4"><a href="/christmas2026/scicli-v5.mp4">Watch the film</a></video>
-<figcaption>Scicli, Sicily · 1 min 31 sec · Sound on<br><a href="#terms">Read the draft draw rules</a></figcaption></figure>
+<figcaption>Scicli, Sicily · 1 min 31 sec · Sound on<br><a href="#terms">Read the draw rules</a></figcaption></figure>
 </section>
 <div class="copy story">
 <div class="label">Optional two-day itinerary · Tour not included</div>
@@ -159,7 +163,7 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 <p>Two days in the south-east, at the pace of a Sicilian morning. Imagine breakfast in Noto. A little table in the morning sun, the clink of an espresso cup, a warm brioche torn in two. Above you, the cathedral steps are turning gold.</p>
 <p>In Siracusa, follow the scent of the sea into Ortigia, the island at the heart of the old city. Stay for the evening, when the lamps come on in the piazza and the last boats slip across the harbour.</p>
 <p class="practical">Noto and Ortigia in Siracusa are suggestions for exploring Sicily independently. The prize does not include a tour.</p>
-<a href="#terms">Read the draft draw rules</a><span class="limit">Limited Christmas edition</span><a class="book" href="#availability">Book your pandoro here</a>
+<a href="#terms">Read the draw rules</a><span class="limit">Limited Christmas edition</span><a class="book" href="#availability">Book your pandoro here</a>
 </div>
 <section class="light">
 <div class="copy"><div class="label">A Christmas note from Luca</div>
@@ -173,7 +177,7 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 </main>
 <dialog id="terms" aria-labelledby="rules-title">
 <div class="bar row"><span>Dolce Sicilia · 2026</span><button type="button" autofocus id="dismiss">Close ×</button></div>
-<article><h2 id="rules-title">A Christmas Journey to Sicily · Draft rules</h2><h3>Promoter and offer</h3><p>AILITY PTE. LTD. (UEN 202326003G), trading as Dolce Sicilia, Singapore. Contact +65 9132 9303. Singapore times (UTC+8) apply.</p><p>Pandoro al Tiramisù costs S$189 plus S$8 per delivery to one address. Singapore delivery from 20 to 29 December 2026 inclusive, subject to confirmation. Bookings close on 29 December 2026 at 20:00 SGT. The initial allocation is 100 pandori. The remaining quantity covers all delivery dates and is updated manually from confirmed orders and cancellations.</p><h3>Eligibility and booking</h3><p>Open to anyone aged 18 or over, wherever they live.</p><p>Choose your delivery date and quantity, then send the prefilled request yourself on WhatsApp to +65 9132 9303. Sending a WhatsApp message does not reserve your box. Your booking is only confirmed when Dolce Sicilia confirms availability. A message alone does not enter you in the draw.</p><p>Each eligible Pandoro al Tiramisù paid for in full gives you one entry. Each person counts once towards the threshold, even with multiple entries.</p><h3>What happens on 2 January 2027?</h3><p>30 or more participants — One winner is drawn for the trip to Scicli.</p><p>3–29 participants — Three different people are drawn to receive one ceramic gift each.</p><p>Exactly 2 participants — Each receives one ceramic gift without a draw.</p><p>Fewer than 2 participants — No draw and no prize.</p><p>If fewer than 30 people qualify, we’ll notify participants. The usual order terms still apply. Traditional ceramic gifts from Caltagirone will be sent by 30 March 2027.</p><h3>Trip for one · 30 or more participants</h3><p><strong>The prize for one includes only these three items.</strong></p><ul><li>Return economy flights from Singapore to Catania via Milan or Rome.</li><li>A private car with a driver from Catania Airport to Scicli and back to the airport.</li><li>Two nights in an Airbnb in a historic palazzo in central Scicli.</li></ul><p>We’ll coordinate available travel slots with the winner for March–June or October–December 2027.</p><p>Noto and Ortigia in Siracusa are suggestions for exploring Sicily independently. The prize does not include a tour.</p><h3>Draw arrangements</h3><p>2 January 2027 · 6 pm SGT (11 am in Lecce, Italy). Where a draw applies, a representative in Singapore will conduct it live on Instagram @dolcesicilia.sg. Chef Luca will join from Lecce. For the trip draw, up to two reserves will be drawn.</p><h3>Data and platforms</h3><p>The promoter uses order records and contact details to administer entries, notify participants and arrange prizes. This promotion is not sponsored, endorsed, administered by or associated with Facebook or Instagram.</p></article></dialog>
+<article><h2 id="rules-title">A Christmas Journey to Sicily · Draft rules</h2><h3>Promoter and offer</h3><p>AILITY PTE. LTD. (UEN 202326003G), trading as Dolce Sicilia, Singapore. Contact +65 9132 9303. Singapore times (UTC+8) apply.</p><p>Pandoro al Tiramisù costs S$189 plus S$8 per delivery to one address. Singapore delivery from 20 to 29 December 2026 inclusive, subject to confirmation. Bookings close on 29 December 2026 at 20:00 SGT. The initial allocation is 100 pandori. The remaining quantity covers all delivery dates and is updated manually from confirmed orders and cancellations.</p><h3>Eligibility and booking</h3><p>Open to anyone aged 18 or over, wherever they live.</p><p>Choose your delivery date and quantity, then send the prefilled request yourself on WhatsApp to +65 9132 9303. Your booking is only confirmed when Dolce Sicilia confirms availability. A message alone does not enter you in the draw.</p><p>Each eligible Pandoro al Tiramisù paid for in full gives you one entry. Each person counts once towards the threshold, even with multiple entries.</p><h3>What happens on 2 January 2027?</h3><p>30 or more participants — One winner is drawn for the trip to Scicli.</p><p>3–29 participants — Three different people are drawn to receive one ceramic gift each.</p><p>Exactly 2 participants — Each receives one ceramic gift without a draw.</p><p>Fewer than 2 participants — No draw and no prize.</p><p>If fewer than 30 people qualify, we’ll notify participants. The usual order terms still apply. Traditional ceramic gifts from Caltagirone will be sent by 30 March 2027.</p><h3>Trip for one · 30 or more participants</h3><p><strong>The prize for one includes only these three items.</strong></p><ul><li>Return economy flights from Singapore to Catania via Milan or Rome.</li><li>A private car with a driver from Catania Airport to Scicli and back to the airport.</li><li>Two nights in an Airbnb in a historic palazzo in central Scicli.</li></ul><p>We’ll coordinate available travel slots with the winner for March–June or October–December 2027.</p><p>Noto and Ortigia in Siracusa are suggestions for exploring Sicily independently. The prize does not include a tour.</p><h3>Draw arrangements</h3><p>2 January 2027 · 6 pm SGT (11 am in Lecce, Italy). Where a draw applies, a representative in Singapore will conduct it live on Instagram @dolcesicilia.sg. Chef Luca will join from Lecce. For the trip draw, up to two reserves will be drawn.</p><h3>Data and platforms</h3><p>The promoter uses order records and contact details to administer entries, notify participants and arrange prizes. This promotion is not sponsored, endorsed, administered by or associated with Facebook or Instagram.</p></article></dialog>
 <footer><a href="#terms">Draft rules</a><span>Dolce Sicilia · AILITY PTE. LTD. · UEN 202326003G</span><a href="https://www.tiramisusg.com/">Return to Dolce Sicilia</a></footer>
 <script>
 const rules=document.getElementById('terms');
@@ -240,7 +244,7 @@ function refresh(){
  day.disabled=qty.disabled=submit.disabled=unavailable;
  submit.textContent=label;
  document.getElementById('stock').hidden=closed;
- document.getElementById('wa-help').hidden=unavailable;
+
  total.value=qty.validity.valid?'S$'+(189*Number(qty.value)+8):'—';
  return !closed && qty.validity.valid && day.validity.valid && !day.options[day.selectedIndex]?.disabled && remaining!==0;
 }
