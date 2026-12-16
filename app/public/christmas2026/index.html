@@ -103,6 +103,18 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 #draw-details summary{cursor:pointer;color:var(--gold);padding:14px 0;font-weight:600;line-height:1.4}
 #draw-details summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 #draw-details[open] summary{padding-bottom:0}
+
+.trip-count{margin:20px 0 18px;padding:17px 19px;background:#192e46;border-radius:12px;border:1px solid #edc38155}
+.trip-count h3{margin:0;color:var(--paper);font:600 16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.trip-count strong{display:block;margin:6px 0;color:var(--gold);font:normal clamp(28px,2.4vw,38px)/1.14 Georgia,serif}
+.trip-count progress{display:block;width:100%;height:9px;background:#42536a;border:0;border-radius:8px;overflow:hidden;appearance:none;margin:11px 0}
+.trip-count progress[hidden]{display:none}
+.trip-count progress::-webkit-progress-bar{background:#42536a}
+.trip-count progress::-webkit-progress-value{background:var(--gold);border-radius:8px}
+.trip-count progress::-moz-progress-bar{background:var(--gold)}
+.trip-count small{margin:4px 0 0;color:#d5dfeb;font-size:15px}
+.trip-count .who{font-size:14px;color:#c4cfde}
+@media(max-width:420px){.trip-count{padding:14px}}
 </style>
 </head>
 <body>
@@ -117,6 +129,13 @@ figcaption{text-align:center;padding:12px 18px;font-size:15px}
 <p><strong>S$189 per pandoro</strong> + S$8 per delivery.<br>Singapore delivery from 20 to 29 December 2026 inclusive, subject to confirmation.<br><b>Bookings close on 29 December 2026 at 20:00 SGT.</b></p>
 <div id="availability" class="facts">
 <div class="lucky"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M4 14h56v11a7 7 0 0 0 0 14v11H4V39a7 7 0 0 0 0-14Z"/><path d="M44 15v34" stroke-dasharray="4 4"/><path fill="currentColor" stroke="none" d="m13 33 10-4 1-11 4-1 3 10 7-2q6 0 2 4l-9 5-1 11-4 1-2-10-7 2Z"/></svg><span>A chance to win a trip to Scicli, the hometown of Dolce Sicilia</span></div>
+<div class="trip-count" role="group" aria-labelledby="people-label">
+<h3 id="people-label">Confirmed eligible participants</h3>
+<div role="status" aria-atomic="true"><strong id="people-count">Count pending</strong>
+<progress hidden id="people-bar" max="30" aria-label="Progress towards the 30-person trip draw threshold"></progress>
+<small id="people-goal">30 people needed for the trip draw.</small></div>
+<small class="who">Each person counts once, even with multiple entries.</small>
+</div>
 <p><b>Lucky draw · 2 January 2027 · 6 pm SGT</b></p>
 <p><b>30+ eligible participants</b> · One winner travels to Sicily. <b>2–29</b> · Caltagirone ceramics. With 2 participants, each receives one without a draw. With 3–29, three people are drawn to receive one each. <b>Fewer than 2</b> · No draw or prize.</p><details id="draw-details"><summary>Who can enter and what’s included?</summary><p>Open to anyone aged 18 or over, wherever they live. Each eligible Pandoro al Tiramisù paid for in full gives you one entry. Each person counts once towards the threshold, even with multiple entries.</p><p>The prize for one includes only these three items. Return economy flights from Singapore to Catania via Milan or Rome. A private car with a driver from Catania Airport to Scicli and back to the airport. Two nights in an Airbnb in a historic palazzo in central Scicli.</p>
 </details><p><a href="#terms">Read the draw rules</a> · <a href="#experience">Explore Scicli ↓</a> · <a href="#film">Watch the film</a></p>
@@ -256,4 +275,26 @@ form.addEventListener('submit',event=>{
  if(Date.now()>=closeAt){refresh();return;}
  location.href=bookingURL;
 });
+
+function renderParticipants(data){
+ const n=data?.confirmedParticipants;
+ const verified=Number.isSafeInteger(n)&&n>=0&&n<=100&&Object.keys(data).length===1;
+ const label=document.getElementById('people-count');
+ const bar=document.getElementById('people-bar');
+ const goal=document.getElementById('people-goal');
+ const display=!verified?'Count pending':n<30?n+' of 30':n+' confirmed';
+ const description=!verified?'30 people needed for the trip draw.':n>=30?'Trip draw threshold reached · 30 required.':(30-n)+' more '+(n===29?'person':'people')+' needed for the trip draw.';
+ if(label.textContent!==display)label.textContent=display;
+ if(goal.textContent!==description)goal.textContent=description;
+ if(verified){bar.value=Math.min(30,n);bar.hidden=false}
+ else{bar.hidden=true;bar.removeAttribute('value')}
+}
+async function refreshParticipants(){
+ try{
+  const response=await fetch('/christmas2026/participants.json',{cache:'no-store',signal:AbortSignal.timeout(10000)});
+  renderParticipants(response.ok?await response.json():null);
+ }catch{renderParticipants(null)}
+}
+refreshParticipants();
+setInterval(refreshParticipants,30000);
 </script></body></html>
