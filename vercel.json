@@ -1,29 +1,16 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "bash scripts/build-site.sh",
-  "installCommand": "npm install",
-  "outputDirectory": "app/dist",
   "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist/christmas2026 && cp app/public/christmas2026/* dist/christmas2026/",
+  "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/christmas2026",
+      "source": "/",
       "destination": "/christmas2026/index.html"
     },
     {
-      "source": "/order",
-      "destination": "/order/index.html"
-    },
-    {
-      "source": "/host",
-      "destination": "/host/index.html"
-    },
-    {
-      "source": "/vending",
-      "destination": "/host/index.html"
-    },
-    {
-      "source": "/((?!christmas2026|host|vending|order|api).*)",
-      "destination": "/index.html"
+      "source": "/christmas2026",
+      "destination": "/christmas2026/index.html"
     }
   ]
 }
